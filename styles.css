@@ -1,0 +1,46 @@
+html {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Calculator-outline {
+    border: solid 2px black;
+    width: 44em;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.display {
+    border: solid 2px grey;
+    width: 40em;
+    height: 5em;
+}
+
+#display-result {
+    padding: 0px 10px;
+    text-align: right;
+    font-size: 32px;
+}
+
+.numbers {
+    display: flex;
+    gap: 60px;
+    width: 33em;
+    flex-wrap: wrap;
+}
+
+
+.numbers button {
+    border: solid 2px grey;
+    font-size: 44px;
+    padding: 20px;
+    width: 100px;
+    height: 100px;
+
+}
