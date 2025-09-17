@@ -6,7 +6,8 @@ html {
 
 .Calculator-outline {
     border: solid 2px black;
-    width: 44em;
+    background-color:#dddddd;
+    width: 24em;
     height: auto;
     display: flex;
     justify-content: center;
@@ -18,14 +19,39 @@ html {
 
 .display {
     border: solid 2px grey;
-    width: 40em;
+    width: 22em;
     height: 5em;
+    margin: 0 0 15px 0;
+    background-color: #f8f8f8;
 }
 
 #display-result {
     padding: 0px 10px;
     text-align: right;
     font-size: 32px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.buttons button {
+    border: solid 2px grey;
+    background-color: #f8f8f8;
+    font-size: 44px;
+    padding: 8px;
+    width: 70px;
+    height: 70px;
+    border-radius: 8px;
+    margin: 10px;
+}
+
+.buttons button:hover {
+    cursor: pointer;
 }
 
 .numbers {
@@ -36,11 +62,15 @@ html {
 }
 
 
-.numbers button {
+.numbers button, .operators button {
     border: solid 2px grey;
     font-size: 44px;
     padding: 20px;
     width: 100px;
     height: 100px;
 
+}
+
+.operator {
+    background-color: #ffcc00 !important;
 }
