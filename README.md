@@ -12,11 +12,6 @@ Designed for clarity, precision, and responsiveness — this calculator provides
 - [Live Demo](#live-demo)
 - [Technologies Used](#technologies-used)
 - [Installation](#installation)
-- [Usage](#usage)
-- [Project Structure](#project-structure)
-- [Code Overview](#code-overview)
-- [Planned Enhancements](#planned-enhancements)
-- [Contributing](#contributing)
 - [License](#license)
 
 ---
@@ -43,7 +38,7 @@ The focus was on **simplicity**, **clean design**, and **solid functionality**.
 ## 🌐 Live Demo
 
 You can run the calculator instantly by opening the project in your browser after download.  
-*(You can also deploy it on GitHub Pages or Netlify for a live version.)*
+*(You can also deploy it on GitHub Pages for a live version.)*
 
 ---
 
