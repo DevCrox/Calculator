@@ -63,6 +63,9 @@ function getAndDisplayResults() {
 
 operatorButtons.forEach( btn => {
     btn.addEventListener("click", () => {
+        if (operator) {
+            getAndDisplayResults(a, b, operator);
+        };
         operator = btn.textContent;
         resultDisplay.textContent = operator;
         if (lastActionWasEquals) {
