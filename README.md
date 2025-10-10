@@ -42,7 +42,7 @@ The focus was on **simplicity**, **clean design**, and **solid functionality**.
 ## 🌐 Live Demo
 
 You can run the calculator instantly by opening the project in your browser after download.  
-*(You can also deploy it on GitHub Pages for a live version.)*
+Github Pages Preview: https://devcrox.github.io/Calculator/
 
 ---
 
