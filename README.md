@@ -5,6 +5,10 @@ Designed for clarity, precision, and responsiveness — this calculator provides
 
 ---
 
+![Calculator Preview](calculator.png)
+
+---
+
 ## 📑 Table of Contents
 
 - [About](#about)
